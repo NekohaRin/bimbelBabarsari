@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: darkgray;
+  background-image: url(../img/study.jpg);
+  background-size: cover;
+}
+
+.container {
+  justify-content: center;
+  width: 800px;
+  padding: 25px;
+  margin: 75px auto;
+  border-radius: 25px;
+  background-color: rgba(226, 226, 226, 0.75);
+  backdrop-filter: blur(20px);
+  box-shadow: 5px 5px 10px rgba(158, 158, 158, 0.85);
+}
+/* for succes.php */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  color: #333;
+}
+
+th {
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.total {
+  font-weight: bold;
+  color: darkred;
+}
